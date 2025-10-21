@@ -1,0 +1,71 @@
+{
+    "timeline": [
+        [
+            0,
+            "EmergenciaTrafico",
+            "En ejecuci\u00f3n",
+            "Ejecutando"
+        ],
+        [
+            4,
+            "EmergenciaTrafico",
+            "Terminado",
+            "Finalizado"
+        ],
+        [
+            4,
+            "SincronizacionSemaforos",
+            "En ejecuci\u00f3n",
+            "Ejecutando"
+        ],
+        [
+            9,
+            "SincronizacionSemaforos",
+            "Terminado",
+            "Finalizado"
+        ],
+        [
+            9,
+            "ProcesamientoSensorial",
+            "En ejecuci\u00f3n",
+            "Ejecutando"
+        ],
+        [
+            15,
+            "ProcesamientoSensorial",
+            "Terminado",
+            "Finalizado"
+        ]
+    ],
+    "resultados": [
+        {
+            "Proceso": "ProcesamientoSensorial",
+            "Inicio": 9,
+            "Final": 15,
+            "Respuesta": 9,
+            "Espera": 0,
+            "Turnaround": 6
+        },
+        {
+            "Proceso": "EmergenciaTrafico",
+            "Inicio": 0,
+            "Final": 4,
+            "Respuesta": 0,
+            "Espera": 0,
+            "Turnaround": 4
+        },
+        {
+            "Proceso": "SincronizacionSemaforos",
+            "Inicio": 4,
+            "Final": 9,
+            "Respuesta": 4,
+            "Espera": 0,
+            "Turnaround": 5
+        }
+    ],
+    "resumen": {
+        "Promedio_espera": 0.0,
+        "Promedio_turnaround": 5.0,
+        "Promedio_respuesta": 4.333333333333333
+    }
+}

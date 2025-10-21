@@ -1,0 +1,4 @@
+Proceso,Inicio,Final,Respuesta,Espera,Turnaround
+ProcesamientoSensorial,9,15,9,0,6
+EmergenciaTrafico,0,4,0,0,4
+SincronizacionSemaforos,4,9,4,0,5

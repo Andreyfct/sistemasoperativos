@@ -1,0 +1,101 @@
+{
+    "timeline": [
+        [
+            0,
+            "ProcesamientoSensorial",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            2,
+            "EmergenciaTrafico",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            4,
+            "SincronizacionSemaforos",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            6,
+            "ProcesamientoSensorial",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            8,
+            "EmergenciaTrafico",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            10,
+            "EmergenciaTrafico",
+            "Terminado",
+            "Proceso finalizado"
+        ],
+        [
+            10,
+            "SincronizacionSemaforos",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            12,
+            "ProcesamientoSensorial",
+            "En ejecuci\u00f3n",
+            "Ejecutando 2 unidades"
+        ],
+        [
+            14,
+            "ProcesamientoSensorial",
+            "Terminado",
+            "Proceso finalizado"
+        ],
+        [
+            14,
+            "SincronizacionSemaforos",
+            "En ejecuci\u00f3n",
+            "Ejecutando 1 unidades"
+        ],
+        [
+            15,
+            "SincronizacionSemaforos",
+            "Terminado",
+            "Proceso finalizado"
+        ]
+    ],
+    "resultados": [
+        {
+            "Proceso": "ProcesamientoSensorial",
+            "Inicio": 0,
+            "Final": 14,
+            "Respuesta": 0,
+            "Espera": 8,
+            "Turnaround": 14
+        },
+        {
+            "Proceso": "EmergenciaTrafico",
+            "Inicio": 2,
+            "Final": 10,
+            "Respuesta": 2,
+            "Espera": 4,
+            "Turnaround": 8
+        },
+        {
+            "Proceso": "SincronizacionSemaforos",
+            "Inicio": 4,
+            "Final": 15,
+            "Respuesta": 4,
+            "Espera": 6,
+            "Turnaround": 11
+        }
+    ],
+    "resumen": {
+        "Promedio_espera": 6.0,
+        "Promedio_turnaround": 11.0,
+        "Promedio_respuesta": 2.0
+    }
+}
